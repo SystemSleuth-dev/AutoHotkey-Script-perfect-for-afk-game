@@ -1,2 +1,1 @@
-# AutoHotkey-Script-perfect-for-afk-game
-A simply script for autopress key in game
+AFK Game Helper: A lightweight AutoHotkey script that auto-presses keys, bypassing FiveM restrictions
